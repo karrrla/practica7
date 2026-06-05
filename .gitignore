@@ -1,0 +1,24 @@
+# Android
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+
+# App build outputs
+app/build/
+
+# Firebase
+google-services.json
+
+# Node
+functions/node_modules/
+
+# Gradle wrapper jar (optional)
+gradle/wrapper/gradle-wrapper.jar
